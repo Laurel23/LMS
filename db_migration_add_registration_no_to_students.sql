@@ -1,0 +1,2 @@
+ALTER TABLE students
+ADD COLUMN registration_no VARCHAR(100) NOT NULL UNIQUE AFTER name;
